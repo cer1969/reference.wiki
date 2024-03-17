@@ -17,6 +17,6 @@
 
 ### Herramientas
 
-- [Git](Git)
-- [Looker Studio](Looker)
+- Git
+- Looker Studio
 
