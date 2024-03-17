@@ -11,12 +11,12 @@
 
 - Python
 - Javascript
-- [Go](go)
+- [Go](Go)
 - Rust
 - D
 
 ### Herramientas
 
-- [Git](../Git)
-- [Looker Studio](./Looker)
+- [Git](Git)
+- [Looker Studio](Looker)
 
