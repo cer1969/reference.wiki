@@ -1,4 +1,4 @@
-# go work
+## go work
 
 ```bash
 go work init ./go-conductor ./test_conductor
@@ -18,7 +18,7 @@ use (
 // replace github.com/cer1969/go-conductor v0.0.0-20170116050539-15e572e94dfe => ./conductor
 ```
 
-# go mod
+## go mod
 
 ```powershell
 go mod init github.com/cer1969/go-test_conductor
@@ -51,7 +51,7 @@ go 1.18
 require github.com/cer1969/go-conductor v0.0.0-20170116050539-15e572e94dfe
 ```
 
-# go run
+## go run
 
 ```powershell
 # Desde carpeta del workspace
@@ -61,7 +61,7 @@ go run ./test_conductor/
 go run .
 ```
 
-# go build
+## go build
 
 ```powershell
 # Desde carpeta del workspace
@@ -74,7 +74,7 @@ go build -o cxtest.exe
 go build -ldflags="-s -w" -o cxtest.exe
 ```
 
-# Otros comandos
+## Otros comandos
 
 ```powershell
 # Consultar variables de entorno de go
