@@ -1,13 +1,13 @@
 
 [Home](./)
 
-### Entornos
+**Entornos**
 
 - NodeJs
 - Power Apps
 - ABAP
 
-### Lenguajes
+**Lenguajes**
 
 - Python
 - Javascript
@@ -15,7 +15,7 @@
 - Rust
 - D
 
-### Herramientas
+**Herramientas**
 
 - Git
 - Looker Studio
